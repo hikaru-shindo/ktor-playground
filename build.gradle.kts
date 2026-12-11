@@ -4,7 +4,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
     id("io.ktor.plugin") version "3.6.2"
     kotlin("plugin.serialization") version "2.5.0"
-    id("org.jlleitschuh.gradle.ktlint") version "12.3.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     id("org.owasp.dependencycheck") version "13.0.0"
     id("jacoco")
 }
